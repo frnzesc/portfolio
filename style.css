@@ -1,0 +1,393 @@
+/* HELP SEARCH
+    - TOP NAV BAR
+    - HOME SECTION
+    - ABOUT SECTION
+    - SKILLS SECTION
+    - HTML COMPONENTS
+*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Rock+Salt&family=Squada+One&family=Archivo+Black&display=swap');
+
+/* TOP NAV BAR */
+
+.logo {
+    font-family: "Rock Salt", cursive;
+    font-weight: bolder;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+    transition: 0.5 ease;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+    color: red;
+}
+
+nav a{
+    color: white;
+    font-family: "Squada One";
+    font-size: 40px;
+    gap: 8px;
+    margin-left: 3rem;
+    transition: 0.3 ease;
+    background: transparent;
+}
+
+nav a:hover,
+nav a.active{
+    transform: scale(1.1);
+    color: red;
+}
+
+header.hide {
+    transform: translateY(-100%);
+    transition: transform 2.5s ease;
+}
+
+/* |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| */
+
+/* HOME SECTION */
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+    background: transparent;
+}
+
+.home-content{
+    font-family: "Julius Sans One";
+}
+
+.home-content h1{
+    font-size: 3.5rem;
+    font-weight: 15rem;
+}
+
+span{
+    color: red;
+}
+
+.home-content h2{
+    font-size: 3.5rem;
+    font-weight: 25rem;
+    margin-top: 5rem;
+}
+
+.typing-text{
+    font-size: 2rem;
+
+}
+
+.typing-text span{
+    position: relative;
+
+}
+
+.typing-text span::before{
+    content: "software Developer";
+    color: red;
+    animation: words 20s infinite;
+
+}
+
+.typing-text span::after{
+    content: "";
+    color: black;
+    position:absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    border-left: 3px solid black;
+    right: -500;
+    animation: cursor 0.6s infinite;
+}   
+
+@keyframes cursor{
+    to{
+        border-left: 3px solid red;
+    }
+}
+
+@keyframes words{
+    0%, 35% {content: "Web Developer";} 
+    36%, 65% {content: "Software Developer";}
+    66%, 100% {content: "programmer";}
+}
+
+.social-icons a{
+    color: white;
+    display: inline-flex;
+    width: 3.5rem;
+    height: 5rem;
+    font-size: 3rem;
+    margin-top: 20px;
+}
+
+.social-icons a:hover{
+    color: red;
+    transform: scale(1.1);
+}
+
+
+.btn{
+    color: white;
+    font-family: "Julius Sans One";
+    font-size: 1.5rem;
+    border: 2px solid white;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    position: relative;
+    top: 185px;
+    animation: bouncePop 3s infinite;
+}
+
+.btn:hover{
+    color: black;
+    font-family: "Julius Sans One";
+    font-size: 1.5rem;
+    font-weight: bolder;
+    border: 2px solid white;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    background-color: white;
+    position: relative;
+    top: 185px;
+}
+
+@keyframes bouncePop {
+    0% {
+        transform: scale(1);
+    }
+
+    60% {
+        transform: scale(1.2);
+    }
+
+    80% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| */
+
+/* ABOUT SECTION */
+
+.about h1{
+    font-size: 5rem;
+    font-family: "Squada One";
+}
+
+.about h2{
+    font-size: 2.5rem;
+    font-family: "Julius Sans One";
+}
+
+.about{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 9%;
+    gap: 5px;
+    flex-direction: column;
+    justify-content: center;
+    background: transparent;
+}
+
+/* |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| */
+
+/* SKILLS SECTION */
+
+.skills{
+    display: flex;
+    padding: 0 9%;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.skills i{
+    font-family: "Julius Sans One";
+    font-size: 2.6rem;
+    align-self: flex-start;
+}
+
+.skills h1{
+    font-family: "Squada One";
+    font-size: 5rem;
+    align-self: flex-start;
+    padding-bottom: 1.5rem;
+}
+
+
+.tools{
+    display: flex;
+    position: relative;
+    margin-top: 10rem;
+    padding: 0 9%;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    margin-left: 12rem;
+    margin-right: 12rem;
+}
+
+.tools h2{
+    font-family: "Archivo black";
+    font-size: 3rem;
+    align-self: flex-start;
+}
+
+.tools p{
+    font-family: "Julius Sans One";
+    font-size: 2.6rem;
+}
+
+.proglang{
+    font-size: 5rem;
+}
+
+.frontend{
+    font-size: 5rem;
+}
+
+/* |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| */
+
+/* RESUME SECTION */
+
+.resume{
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(black, #880808, black);
+    align-items: center;
+    flex-direction: column;
+}
+
+.res{
+    width: 35%;
+    height: auto;
+    margin-top: 3rem;
+}
+
+.download-btn {
+    margin-top: 25px;
+    padding: 15px 4em;
+    color: white;
+    font-family: "Julius Sans One";
+    font-size: 1.5rem;
+    border: 2px solid white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    animation: bouncePop 3s infinite;
+}
+
+
+.download-btn:hover {
+    background-color: white;
+    transform: translateY(-2px);
+    color: #0d0d0d;
+}
+
+.download-btn:active {
+    transform: translateY(0);
+}
+
+/* |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| */
+
+/* HTML COMPONENTS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+html{
+    color: white;
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+
+header{
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    filter: drop-shadow(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background-color: transparent;
+}
+
+.bghome{
+    width: 100%;
+    height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    margin: 0;
+    background: url("imgs/a.png") top center no-repeat;
+    background-size: 100% auto;
+    background-color: #0d0d0d;
+} 
+
+.skills-page{
+    background: url("imgs/tres.jpg") no-repeat; 
+    background-size: cover;
+    background-color: #0d0d0d;
+    min-height: 100dvh;
+}
+
+body{
+    width: 100%;
+    height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    margin: 0;
+    background: #0d0d0d;
+}
+
+section{
+    min-height: 100dvh;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    scroll-snap-type: proximity;
+    padding-top: 80px;
+}
+
+.projects-page {
+    scroll-snap-type: none;
+}
+
+.projects-page section {
+    scroll-snap-align: none;
+}
+
+.resume-page {
+    scroll-snap-type: none;
+}
+
+.resume-page section {
+    scroll-snap-align: none;
+}
+
+.footer{
+    justify-items: end;
+    margin-right: 2rem;
+}
+
